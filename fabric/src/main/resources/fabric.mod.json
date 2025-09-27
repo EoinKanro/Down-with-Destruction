@@ -1,0 +1,41 @@
+{
+    "schemaVersion": 1,
+    "id": "${mod_id}",
+    "version": "${version}",
+    "name": "${mod_name}",
+    "description": "${description}",
+    "mixins": [
+        "downwithdestruction.mixins.json"
+    ],
+    "authors": [
+        "${mod_author}"
+    ],
+    "contact": {
+        "homepage": "${project_url}",
+        "issues": "${project_issues_url}"
+    },
+    "license": "${license}",
+    "icon": "icon.png",
+    "environment": "*",
+    "entrypoints": {
+        "main": [
+            "io.github.eoinkanro.mc.downwithdestruction.DownWithDestruction"
+        ],
+        "modmenu": [
+            "io.github.eoinkanro.mc.downwithdestruction.conf.ModMenuScreen"
+        ]
+    },
+    "depends": {
+        "fabricloader": ">=${fabric_loader_version}",
+        "fabric-api": "*",
+        "minecraft": "${minecraft_fabric_version_range}",
+        "java": ">=${java_version}",
+        "kanrommon": "${kanrommon_fabric_version_range}",
+        "cloth-config": ">=${cloth_api_version}",
+        "modmenu": ">=${modmenu_version}"
+    },
+    "suggests": {
+        "another-mod": "*"
+    }
+}
+  
