@@ -1,3 +1,5 @@
+MOVED TO https://gitlab.com/eoin.kanro/minecraft/Down-with-Destruction
+
 ### 💥 Down with Destruction 
 
 It is a mod that stops mobs, items, and projectiles from breaking blocks in your Minecraft world. 
